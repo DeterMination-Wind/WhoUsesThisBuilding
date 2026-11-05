@@ -1,6 +1,7 @@
 # WhoUsesThisBuilding / 谁在用这个建筑
 
-> [NOTE] 若有反馈，请发送反馈到bugsoc@qq.com / If you have any feedback, please send it to bugsoc@qq.com
+> [!NOTE]
+> 若有反馈，请发送反馈到bugsoc@qq.com / If you have any feedback, please send it to bugsoc@qq.com
 
 > 从一个建筑反查依赖它的逻辑处理器，少找一会儿，多理解一点。
 
