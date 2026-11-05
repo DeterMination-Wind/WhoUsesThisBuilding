@@ -1,5 +1,7 @@
 # WhoUsesThisBuilding / 谁在用这个建筑
 
+> [NOTE] 若有反馈，请发送反馈到bugsoc@qq.com / If you have any feedback, please send it to bugsoc@qq.com
+
 > 从一个建筑反查依赖它的逻辑处理器，少找一会儿，多理解一点。
 
 WhoUsesThisBuilding 是面向 Mindustry 逻辑创作的排错工具。当某个建筑被改动、替换或出现异常时，你可以直接从建筑反查哪些处理器正在使用它，而不必在整张地图里逐个打开处理器猜测依赖关系。
